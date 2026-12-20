@@ -4,7 +4,7 @@ Compares spatial contrast enhancement pipelines using OpenCV and NumPy — contr
 
 ![Contrast enhancement diagnostic panel showing BGR HE, CIELAB HE, CLAHE clip limits, auto-gamma, and histograms/CDFs](demo.jpg)
 
-## Results (`clahe_1.jpg`)
+## Results (`clahe_1_panel.jpg`)
 
 | Stage | Parameters | Panel-Reported Metrics |
 | :--- | :--- | :--- |
