@@ -2,7 +2,7 @@
 
 Compares spatial contrast enhancement pipelines using OpenCV and NumPy — contrasting naive independent-channel BGR histogram equalization against luminance-only CIELAB global HE, tuned CLAHE clip limits (`2.0` vs. `6.0` on an `8×8` tile grid), and auto-gamma exposure correction followed by CLAHE. Renders a 3×3 diagnostic panel complete with grayscale histograms and normalized CDF curves directly in OpenCV (no `matplotlib` dependency). Built as a single-file classical computer vision pipeline for CSE381 at MSA University.
 
-![Contrast enhancement diagnostic panel showing BGR HE, CIELAB HE, CLAHE clip limits, auto-gamma, and histograms/CDFs](demo.jpg)
+![Contrast enhancement diagnostic panel showing BGR HE, CIELAB HE, CLAHE clip limits, auto-gamma, and histograms/CDFs](clahe_1_panel.jpg)
 
 ## Results (`clahe_1_panel.jpg`)
 
